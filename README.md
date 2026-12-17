@@ -2,7 +2,7 @@
 
 The full code from the Elite Dev News video **Temporal Go Tutorial Part 2: Saga Pattern, Updates and Workflow Versioning**.
 
-Video: VIDEO_URL
+Video: https://youtu.be/_ITlZuZ5Tws
 
 A small order-fulfilment workflow (reserve stock → charge card → wait for an address → book shipping) built with the
 [Temporal Go SDK](https://github.com/temporalio/sdk-go). It shows the three things that break Temporal apps once
